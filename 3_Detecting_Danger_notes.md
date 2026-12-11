@@ -1,4 +1,4 @@
-# Technical AI Safety — Unit 3: Detecting danger
+# 3 Detecting danger — study notes
 
 **Independent, AI-assisted study notes.** These notes accompany the [BlueDot Technical AI Safety course](https://bluedot.org/courses/technical-ai-safety). They are not official BlueDot material and do not imply endorsement by BlueDot or the source authors. Original publications are linked beside the summaries; interpretations and limitations should be checked against those sources.
 

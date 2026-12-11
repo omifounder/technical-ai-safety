@@ -1,4 +1,4 @@
-# Safe AI — complete course-resource companion and 2026 research updates
+# 8 Safe AI — complete course-resource companion and 2026 research updates
 
 **Prepared:** 11 December 2026  
 **Scope:** all required, optional, embedded and substantive supporting resources collected in the supplied Technical AI Safety Units 1–6, plus the supplied Project Sprint stages 1–3 and the additional-reading register A1–A65.  

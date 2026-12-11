@@ -1,4 +1,4 @@
-# Training safer models — study notes
+# 2 Training safer models — study notes
 
 **Independent study notes based on BlueDot Technical AI Safety, Unit 2.**  
 **Evidence snapshot:** 10 December 2026  

@@ -1,4 +1,4 @@
-# Safe AI — Appendix: study guidance and reference collection
+# 8 Safe AI — Appendix: study guidance and reference collection
 
 **Companion to:** [Newest dated entries across all topics](8_Safeai_recent_2026.md).  
 **Coverage:** 203 retained resource entries, complementing the 41 selected 2026 additions in the main guide. Together, the two documents preserve all 244 entries.

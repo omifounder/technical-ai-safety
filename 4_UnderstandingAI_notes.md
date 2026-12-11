@@ -1,4 +1,4 @@
-# Technical AI Safety — Unit 4: Understanding AI
+# 4 Understanding AI — study notes 
 
 **Independent, AI-assisted study notes.** These notes accompany the [BlueDot Technical AI Safety course](https://bluedot.org/courses/technical-ai-safety). They are not official BlueDot material and do not imply endorsement by BlueDot or the source authors. Original publications are linked beside the summaries; interpretations and limitations should be checked against those sources.
 

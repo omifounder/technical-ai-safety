@@ -1,4 +1,4 @@
-# Unit 6 — Start contributing: study notes
+# 6 Start contributing — study notes
 
 **Independent, AI-assisted study notes based on BlueDot Technical AI Safety.** This is not official BlueDot material. Summaries distinguish the original authors' findings from interpretive study notes, and link to the original works.  
 **Evidence snapshot:** 10 December 2026  
