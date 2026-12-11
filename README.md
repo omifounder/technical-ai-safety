@@ -1,6 +1,6 @@
 > These independent notes accompany my [BlueDot Impact Technical AI Safety](https://bluedot.org/courses/technical-ai-safety) studies. My contribution is a collection of 41 resources from 2026, organised around the six course topics and summarised with AI assistance. Original sources are linked; corrections are welcome.
 
-**Study guides:** [Unit 1](1_Tech_Challenges_with_AI_notes.md) · [Unit 2](2_Training_Safer_Models_notes.md) · [Unit 3](3_Detecting_Danger_notes.md) · [Unit 4](4_UnderstandingAI_notes.md) · [Unit 5](5_Minimising_Harm_notes.md) · [Unit 6](6_Start_Contributing_notes.md) · [Appendix](8_Safeai_recent_2026_Appendix.md) · [Repository information](#repository-information)
+**Study guides:** [Unit 1](1_Tech_Challenges_with_AI_notes.md) · [Unit 2](2_Training_Safer_Models_notes.md) · [Unit 3](3_Detecting_Danger_notes.md) · [Unit 4](4_UnderstandingAI_notes.md) · [Unit 5](5_Minimising_Harm_notes.md) · [Unit 6](6_Start_Contributing_notes.md) · [Appendix](8_Safeai_recent_2026_Appendix.md)
 
 ---
 
